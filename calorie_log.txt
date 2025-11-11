@@ -1,0 +1,12 @@
+Meal Name	Calories (kcal)
+-------------------------------
+Dinner		30.0
+snack		20.0
+breakfast		15.0
+lunch		40.0
+
+Total Calories Consumed:	 105.0 kcal
+
+Average Calories per Meal:	 26.25 kcal
+
+Log Date and Time: 2025-11-11 21:08:10.261389
